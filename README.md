@@ -19,6 +19,7 @@ FuckAntiCheatExpert 是一个用于限制腾讯反作弊工具，它会做两件
 1. 在 [release](https://github.com/numlinka/FuckAntiCheatExpert/releases) 页面下载最新版本的可执行程序文件。
 2. 运行可执行文件。
 
+当然，对于不想下载可执行文件的用户，本项目也提供了 [PowerShell 脚本](https://github.com/numlinka/FuckAntiCheatExpert/blob/master/FuckACE.ps1)，它的功能可能没有可执行文件那么完善，但是它的使用方法更加简单。
 
 ## 内容补充
 
