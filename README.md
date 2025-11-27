@@ -29,4 +29,4 @@ FuckAntiCheatExpert 是一个用于限制腾讯反作弊工具，它会做两件
 
 ---
 
-该工具使用 [GPLv3.0](https://github.com/numlinka/FuckAntiCheatExpert/blob/main/LICENSE) 协议开源，您可以在遵守协议的前提下自由使用、修改和分发本工具。
+该工具使用 [GPLv3.0](https://github.com/numlinka/FuckAntiCheatExpert/blob/master/LICENSE) 协议开源，您可以在遵守协议的前提下自由使用、修改和分发本工具。
